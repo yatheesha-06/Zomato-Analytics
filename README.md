@@ -29,10 +29,18 @@ An exploratory data analysis project using the historical Zomato Bangalore Resta
 - Business Insights
 
 ## Visualizations
-1. Restaurant Location Analysis
-2. Rating Distribution
-3. Restaurant Price Analysis
-4. Correlation Heatmap
+
+### Restaurant Locations
+![Location Analysis](visualizations/location_analysis.png)
+
+### Rating Distribution
+![Rating Distribution](visualizations/rating_distribution.png)
+
+### Price Analysis
+![Price Analysis](visualizations/price_analysis.png)
+
+### Correlation Heatmap
+![Correlation Heatmap](visualizations/correlation_heatmap.png)
 
 ## Dataset
 Historical Zomato Bangalore Restaurants dataset.
